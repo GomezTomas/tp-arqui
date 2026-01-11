@@ -1,0 +1,14 @@
+server:
+  port: 8009
+
+spring:
+  application:
+    name: msvc-ia
+
+groq:
+  api-key: ${GROQ_API_KEY}
+  base-url: https://api.groq.com/openai
+  model: llama-3.1-8b-instant
+  temperature: 0.3
+
+
